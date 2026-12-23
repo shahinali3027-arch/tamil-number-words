@@ -1,0 +1,9 @@
+{
+  "name": "tamil-number-words",
+  "version": "0.1.0",
+  "description": "Convert whole numbers to Tamil words (Indian numbering system)",
+  "main": "index.js",
+  "scripts": { "test": "node --test" },
+  "keywords": ["tamil", "number-to-words", "invoice"],
+  "license": "MIT"
+}
